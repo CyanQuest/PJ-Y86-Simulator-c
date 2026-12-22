@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/cyan/Documents/UniversityLearning/JUNIOR.1/ICS/PJ-Y86-Simulator-c",
+      "program": "/Users/cyan/Documents/UniversityLearning/JUNIOR.1/ICS/PJ-Y86-Simulator-c/build/Debug/outDebug"
+    }
+  ]
+}
